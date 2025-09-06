@@ -1,0 +1,198 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: hsl(202, 86%, 94%);
+    padding: 5rem;
+}
+
+main{
+    width: 70%;
+    /* border: 1px solid; */
+    display: flex;
+    margin: auto;
+    height: 75vh;
+    background-color: white;
+    border-radius: 20px;
+   
+}
+.right,
+.left{
+    /* border: 1px solid; */
+    width: 50%;
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    background-color: white;
+    border-radius:20px 0 0 20px;
+
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: .5rem 0;
+    p{
+        text-decoration: underline;
+    }
+}
+#clear{
+    color: grey;
+}
+#clear:hover{
+    color: black;
+}
+.amount{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.year{
+    display: flex;
+    padding: .5rem 0;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.term,
+.rate{
+    display: flex;
+    flex-direction: column;
+    gap: .2rem;
+    width: 50%;
+}
+input[ type = text]{
+    height:2rem ;
+}
+input[ type = text]:hover{
+    border:  2px solid black;
+}
+.radio{
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    accent-color: hsl(61, 70%, 52%);;
+}
+.repayment:hover{
+    border:1px solid hsl(61, 70%, 52%);
+}
+.repayment{
+    border: 1px solid black;
+    padding: .5rem;
+    display: flex;
+    gap: 1rem;
+    
+}
+.calculate{
+    border: 1px solid hsl(61, 70%, 52%);
+    background-color: hsl(61, 70%, 52%);
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+    padding: .3rem;
+    border-radius: 50px;
+    margin-top: 2rem;
+}
+.calculate:hover{
+    background-color:hsl(61, 46%, 58%) ;
+}
+.mortgageError,
+.termError,
+.rateError,
+.radioError{
+    color: hsl(4, 69%, 50%);
+    display: none;
+}
+
+.right{
+    background-color: hsl(202, 55%, 16%);
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: .5rem;
+    position: relative;
+    border-radius:0 20px 20px 70px ;
+}
+.empty figure{
+    
+    img{
+        width: 100%;
+    }
+    width: 40%;
+    margin: auto;
+
+
+}
+
+
+.writeup{
+    text-align: center;
+    
+}
+
+
+
+
+.completed{
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+
+
+
+    display: none;
+}
+.completed h2,
+.completed p
+{
+    padding: .5rem 0;
+}
+.results{
+    background-color:rgb(27, 32, 37) ;
+    padding: .5rem;
+    h1{
+        color: hsl(61, 70%, 52%);
+        font-size: 50px;
+    }
+}
+
+
+
+
+@media screen and (max-width:768px){
+    main{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .left,
+    .right{
+        width: 100%;
+        border-radius: 0;
+    }
+    nav{
+        flex-direction: column;
+        justify-content: left;
+        align-items: start;
+    }
+    .year{
+        flex-direction: column;
+        width: 100%;
+    }
+    .term,
+    .rate{
+        width: 100%;
+    }
+    .calculate{
+        width: 100%;
+    }
+}

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+  <title>Frontend Mentor | Mortgage repayment calculator</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+  <form action="">
+<main>
+  <aside class="left"> 
+
+      <nav class="top"><h2>Mortgage Calculator
+      </h2><p id="clear" onclick="location.reload()">Clear All</p></nav>
+
+      <span class="amount">
+          <label for="mortgage">Mortgage Amount
+          </label>
+          <input type="text" id="mortgage"> 
+          <div class=" mortgageError">This Field Is Required
+          </div>
+      </span>
+
+      <span class="year">
+            <aside class="term">
+                <label for="year">Mortgage Type</label>
+                <input id="year" type="text">
+                <div class="termError">
+                  This Field Is Required
+                </div>
+            </aside>
+
+            <aside class="rate">
+              <label for="interest">Interest Rate
+              </label>
+              <input id="interest" type="text">
+              <div class="rateError">
+              This Field Is Required</div>
+            </aside>
+      </span>
+
+      <span class="radio">
+        <p>Mortgage Type</p>
+            <aside class="repayment">
+              <input id="repayment" type="radio" name="only">
+              <label for="repayment">Repayment</label>
+            </aside>
+
+            <aside class="repayment">
+              <input id="only" type="radio" name="only">
+              <label for="only">Interest Only</label>
+            </aside>
+               <div class="radioError">This Field Is Required
+      </div>
+      </span>
+   
+   
+      <button class="calculate">
+        <figure id="calc"><img src="./assets/images/icon-calculator.svg" alt=""></figure>
+        <p>Calculate Repayments</p>
+      </button>
+
+  </aside>
+  <aside class="right">
+    <span class="empty">
+        <figure><img src="./assets/images/illustration-empty.svg" alt=""></figure>
+    
+       <div class="writeup"> 
+        <h2>Results shown here</h2>
+        <p>Complete the form and click "calculate repayments" to see what your monthly repayments would be</p>
+       </div>
+
+    </span>
+
+    <span class="completed">
+          <h2>Your results</h2>
+          <p>Your results are shown below based on the information you provided. To adjust the results , edit the information and click "calculate repayments" again </p>
+
+          <div class="results">
+                <p>Your monthly repayments</p>
+                <h1 id="amount">£0</h1><hr>
+                <p>Total you'll repay over the term</p>
+                <h2 id="repay">£0</h2>
+          </div>
+    </span>
+
+
+  </aside>
+</main>
+  </form>
+
+<script src="./style.js"></script>
+
+
+<!-- 
+  Mortgage Calculator
+  Clear All
+
+  Mortgage Amount
+
+  Mortgage Term
+
+  Interest Rate
+
+  Mortgage Type
+  Repayment
+  Interest Only
+
+  Calculate Repayments -->
+
+
+
+
+
+  <!-- Empty results start -->
+
+
+
+
+  <!-- Results shown here
+
+  Complete the form and click “calculate repayments” to see what 
+  your monthly repayments would be. -->
+
+
+
+
+
+
+  <!-- Empty results end -->
+
+  <!-- Completed results start -->
+
+
+
+
+
+
+  <!-- Your results
+
+  Your results are shown below based on the information you provided. 
+  To adjust the results, edit the form and click “calculate repayments” again.
+
+  Your monthly repayments -->
+
+
+
+  <!-- Total you'll repay over the term -->
+
+  <!-- Completed results end -->
+  
+
+</body>
+</html>
